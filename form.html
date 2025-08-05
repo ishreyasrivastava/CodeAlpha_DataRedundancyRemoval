@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Redundancy Checker</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+        input, textarea {
+            display: block;
+            margin: 10px 0;
+            width: 300px;
+            padding: 8px;
+        }
+        .status {
+            margin-top: 20px;
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h2>Enter Your Data</h2>
+    <form method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Enter a message..." required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+
+    {% if status %}
+        <div class="status">{{ status }}</div>
+    {% endif %}
+</body>
+</html>
